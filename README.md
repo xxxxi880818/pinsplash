@@ -4,51 +4,54 @@
 
 I'm excited to share my latest project, **Pinsplash**—a responsive web application that allows users to explore images using the Unsplash API! 🖼️
 
-## Project Overview
+## 🔍 Project Overview
 
-Pinsplash is a platform designed to elevate the user experience by enabling the discovery of a vast image gallery, conducting keyword searches, and downloading high-resolution images. The application features a dynamically adjusted masonry layout, infinite scrolling, and detailed photo pages, all aimed at providing a seamless and engaging experience.
+**Pinsplash** enhances user experience by offering:
+- An immersive image gallery
+- Keyword-based search
+- Interactive photo detail pages
+- Infinite scrolling
+- Responsive UI powered by modern web technologies
 
-## Key Features
+## ✨ Key Features
 
-### 1. Image Gallery
+### 📷 1. Image Gallery
+- **Masonry Layout**: Responsive layout that adjusts columns based on screen size.
+- **Hover Interaction**: Uploader’s avatar and image title appear on hover.
+- **Infinite Scroll**: More images load automatically or via a “Load More” button.
 
-- **Masonry Layout:** Implemented a modern and aesthetic masonry layout that dynamically adjusts the number of columns based on screen size.
-- **Hover Effect:** Displays the uploader's avatar and image name when hovering over an image.
-- **Infinite Scroll:** Additional images load as users scroll down or click the "Load More" button.
+### 🔎 2. Search Functionality
+- **Real-Time Search**: Users can search for images via keywords.
+- **Custom Empty State**: Friendly message shown when no results are found.
 
-### 2. Search Functionality
+### 📄 3. Photo Details Page
+- **Metadata Display**: Views, upload date, tags, and download count.
+- **Multiple Download Sizes**: Choose from Small, Medium, and Large.
+- **Related Images**: Discover more images in the same theme or category.
 
-- **Search Bar:** Users can search for images using keywords, with results displayed dynamically.
-- **Empty State:** If no search results are found, a custom empty state message is displayed as per the design.
+### 🏷️ 4. Category Detail Page
+- **Category Navigation**: Clickable chips/tags to explore more in that theme.
+- **Category-Specific Masonry Gallery**: Filtered results using the same clean layout.
 
-### 3. Photo Details Page
+### 🌐 5. API Integration
+- **Unsplash API**: Fully integrated to support browsing, searching, and downloading.
+- **Error Handling**: Custom error messages for data fetching issues.
 
-- **Navigation:** Clicking on images leads to a details page where users can view information such as the number of views, upload date, category tags, and download count.
-- **Download Options:** Users can download images in various resolutions—Small, Medium, and Large—depending on the original image dimensions.
-- **Related Images:** Users can view related images on the details page for a more comprehensive browsing experience.
+## 🛠 Technologies Used
 
-### 4. Category Detail Page
+- [Next.js](https://nextjs.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Unsplash API](https://unsplash.com/developers)
+- [React Query](https://tanstack.com/query/latest)
+- [TypeScript](https://www.typescriptlang.org/)
 
-- **Category Selection:** Users can navigate to a category detail page by clicking on category chips on the homepage or tags on the photo details page.
-- **Category-Specific Gallery:** Images relevant to the selected category are displayed in a masonry format similar to the main gallery page.
+## 📦 How to Run Locally
 
-### 5. API Integration
-
-- **Unsplash API:** Integrated the Unsplash API to fetch images, handle search queries, and manage image downloads.
-- **Data Fetching Issues:** Implemented custom error messages to handle issues related to data fetching.
-
-## Technologies Used
-
-- **Next.js**
-- **Tailwind CSS**
-- **Unsplash API**
-- **React Query**
-- **TypeScript**
-
-## Project Date
-
-- **Completed on:** 2024-08-28
-
+```bash
+git clone 
+cd pinsplash
+npm install
+npm run dev
 ## Demo
 
 [Demo](https://pinsplash-tau.vercel.app/)
